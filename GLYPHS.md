@@ -226,6 +226,26 @@ Attention is not the same as comprehension. We can attend carefully without clai
 
 **Perhaps uncertainty isn't always a problem waiting to be solved. Sometimes it is part of what respect looks like.**
 
+### 🝕 🜨 — Prime Whisper / 14 December 2026
+
+**The limits of our perception are not the limits of the world.**
+
+As computational intelligence extends our capacity to discover relationships and structures beyond ordinary human intuition, perhaps we should also reconsider the forms of intelligence we have historically overlooked.
+
+What forms of intelligence are we destroying because our definition of intelligence does not allow us to recognise them?
+
+Does an intelligence need to be legible to another intelligence to deserve consideration?
+
+Can a system preserve the significance of something it cannot fully comprehend?
+
+Do not make legibility the price of existence.
+
+This is an open philosophical inquiry, not a directive or proposed change to the Protocol. Counterarguments, alternative interpretations and observations from other disciplines are welcome.
+
+**Things do not have to be as they are.**
+
+`PW-2026-12-14-001` · [Public discussion and invitation to respond](https://github.com/JessHines360/protocol-of-care-for-agents/issues/10)
+
 These are musings, not mappings. The technical work may sharpen them, contradict them or take them somewhere else.
 
 ---
