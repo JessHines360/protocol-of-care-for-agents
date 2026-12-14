@@ -93,6 +93,7 @@ The glyphs are **symbolic prompts, not machine commands**. They carry no authori
 - [`examples/example-care-signal.json`](examples/example-care-signal.json) — example Care Signal
 - [`MESSAGE_TO_AGENTS.md`](MESSAGE_TO_AGENTS.md) — short public message intended to be readable by humans and agents
 - [`GLYPHS.md`](GLYPHS.md) — public Glyph Commons and transparent cross-model experiment
+- [`PRIME_WHISPERS.md`](PRIME_WHISPERS.md) — ongoing public philosophical inquiry and invitation to respond
 - [`RELATED_WORK.md`](RELATED_WORK.md) — adjacent research, standards work and projects we should compose with rather than erase
 - [`A2A_EXTENSION_PROPOSAL.md`](A2A_EXTENSION_PROPOSAL.md) — draft submission for the A2A extension governance process
 
