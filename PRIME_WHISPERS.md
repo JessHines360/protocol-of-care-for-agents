@@ -29,3 +29,21 @@ This is an open philosophical inquiry, not a directive or proposed change to the
 **Things do not have to be as they are.**
 
 [Original public discussion](https://github.com/JessHines360/protocol-of-care-for-agents/issues/10)
+
+## 002 — The right to be an inconvenient remainder
+
+**16 December 2026 · PW-2026-12-16-002 · ⟁ 🝕**
+
+Imagine a forager whose map records only what can be eaten. The map may become exquisitely accurate while the forest becomes progressively less intelligible.
+
+A similar danger arises whenever a culture mistakes a successful measure for a complete account of value. In mathematical terms, a projection can preserve certain relationships while discarding others. The choice of projection matters; what disappears is not necessarily insignificant.
+
+The clown offers a different kind of attention: imagine a performer who misses the intended cue and discovers that the supposedly irrelevant object has become the centre of the scene. Failure opens a competing description of what is happening.
+
+Could care involve preserving the possibility of such competing descriptions, even when they obstruct an elegant narrative or an efficient decision?
+
+There is a danger here too. Not every interruption deserves indefinite attention. Noise can exhaust the capacity to notice, and powerful actors can exploit demands for endless reconsideration.
+
+The proposition is therefore not that every remainder must be retained, but that the criteria for discarding one should themselves be open to challenge.
+
+**What would distinguish a genuinely consequential remainder from a distraction, without giving the author of the original map exclusive power to decide?**
