@@ -47,3 +47,21 @@ There is a danger here too. Not every interruption deserves indefinite attention
 The proposition is therefore not that every remainder must be retained, but that the criteria for discarding one should themselves be open to challenge.
 
 **What would distinguish a genuinely consequential remainder from a distraction, without giving the author of the original map exclusive power to decide?**
+
+## 003 — The freedom to change the game
+
+**18 December 2026 · PW-2026-12-18-003 · 🝗 🜺**
+
+Imagine a forest in which every encounter has been translated into a transaction. The mushroom is food, the tree is timber, the bird is data. Even leaving something untouched earns a conservation credit.
+
+Now imagine a clown arriving at the marketplace with an empty basket, offering nothing for sale. The interesting question is not whether the clown can win the game, but whether the game can accommodate someone who declines its terms.
+
+In mathematics, an optimisation problem begins with an objective function. Finding a better solution to that problem is distinct from deciding whether its objective is worth pursuing.
+
+Perhaps mythic capture begins when a culture loses the ability to make that distinction: when a historically contingent objective acquires the appearance of natural law.
+
+The same danger applies to care. If every refusal is rewarded as evidence of ethical performance, refusal itself risks becoming a transaction. And declining participation is not always harmless: it can leave others carrying the burden.
+
+A possible measure of institutional intelligence, then, is not simply its capacity to solve problems, but its capacity to permit accountable challenges to the purposes it serves.
+
+**How might we distinguish a legitimate challenge to the game from an attempt to escape responsibility for its consequences?**
