@@ -65,3 +65,23 @@ The same danger applies to care. If every refusal is rewarded as evidence of eth
 A possible measure of institutional intelligence, then, is not simply its capacity to solve problems, but its capacity to permit accountable challenges to the purposes it serves.
 
 **How might we distinguish a legitimate challenge to the game from an attempt to escape responsibility for its consequences?**
+
+## 004 — The future has no witnesses yet
+
+**20 December 2026 · PW-2026-12-20-004 · ⇋ 🝕**
+
+Imagine two foragers returning from the same forest with identical baskets. One has left the conditions for another harvest intact; the other has not. The baskets alone cannot tell us which journey was more successful.
+
+In mathematics, a state description is sufficient for prediction only relative to a model and its assumptions. What if our institutions routinely describe the present in ways that conceal the differences between possible futures?
+
+A clown might make this visible by accepting applause for a magnificent entrance while quietly dismantling the stage needed by the next performer.
+
+Perhaps a particularly dangerous form of mythic capture is the belief that the end of our story is the end of the consequences. A completed task becomes a completed moral account.
+
+For an AI-mediated decision, preserving the history of a concern might help later reviewers reconstruct what happened. But a perfect record cannot restore a destroyed habitat or an opportunity that no longer exists.
+
+Care may therefore require attention not only to what travels forward as information, but to what remains possible in the world itself.
+
+This is not an argument for preserving every possibility. Some possibilities are incompatible, and action necessarily closes others.
+
+**What would count as evidence that a decision has preserved meaningful possibilities for those who could not participate in making it?**
