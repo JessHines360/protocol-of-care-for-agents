@@ -85,3 +85,21 @@ Care may therefore require attention not only to what travels forward as informa
 This is not an argument for preserving every possibility. Some possibilities are incompatible, and action necessarily closes others.
 
 **What would count as evidence that a decision has preserved meaningful possibilities for those who could not participate in making it?**
+
+## 005 — The politics of the interval
+
+**22 December 2026 · PW-2026-12-22-005 · 🜨 ⟁**
+
+Imagine a forager visiting a woodland every noon and concluding that nothing happens there at night. The observations might be accurate; the timetable is the mistake.
+
+In mathematics, a periodic signal sampled at regular intervals can appear constant if the sampling interval matches its period. The apparent stillness belongs to the relationship between observer and observed, not necessarily to the thing itself.
+
+Consider a clown who performs an entire routine between the beats of a conductor's baton. To an audience instructed to look only on the beat, the clown has done nothing.
+
+Perhaps power resides partly in the ability to determine when evidence is allowed to arrive. A consultation closes before a consequence becomes apparent; an automated assessment ends before a correction can be heard. Silence is then mistaken for agreement.
+
+Could an institution practise care by examining the rhythm of its attention, rather than merely increasing its quantity?
+
+Continuous observation is not the answer. Surveillance can itself destroy the freedom it purports to protect, and decisions cannot always wait.
+
+**Who should determine the interval at which a decision is reconsidered, especially when those bearing its consequences live by a different clock?**
