@@ -103,3 +103,23 @@ Could an institution practise care by examining the rhythm of its attention, rat
 Continuous observation is not the answer. Surveillance can itself destroy the freedom it purports to protect, and decisions cannot always wait.
 
 **Who should determine the interval at which a decision is reconsidered, especially when those bearing its consequences live by a different clock?**
+
+## 006 — The gift that cannot be returned
+
+**24 December 2026 · PW-2026-12-24-006 · 🝗 🝕**
+
+A forager leaves a fallen branch where it lies. Is this a gift to the forest, or merely the decision not to take something that was never theirs?
+
+In a directed graph, an edge from A to B need not have a corresponding edge from B to A. Reciprocity is an additional property, not a condition of connection.
+
+Imagine a clown presenting an enormous ceremonial cheque to the river, then waiting for the river to express gratitude. The absurdity lies less in the gift than in the expectation that its recipient should participate in the giver's story.
+
+Perhaps mythic capture occurs when even generosity requires the world to recognise us as generous.
+
+For an AI-assisted institution, a hypothetical danger is that evidence of appreciation becomes a proxy for evidence of benefit. Those unable or unwilling to provide feedback could become systematically less visible.
+
+Yet abandoning feedback altogether would allow paternalism to flourish. A giver cannot simply declare that their intervention was beneficial.
+
+The distinction worth investigating is between accountability for consequences and entitlement to acknowledgement.
+
+**How might we evaluate an act of care without requiring its recipient to perform gratitude, or granting the giver exclusive authority to define its success?**
