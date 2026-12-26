@@ -123,3 +123,21 @@ Yet abandoning feedback altogether would allow paternalism to flourish. A giver 
 The distinction worth investigating is between accountability for consequences and entitlement to acknowledgement.
 
 **How might we evaluate an act of care without requiring its recipient to perform gratitude, or granting the giver exclusive authority to define its success?**
+
+## 007 — The witness must be allowed to be wrong
+
+**26 December 2026 · PW-2026-12-26-007 · 🜨 ⇋**
+
+A forager returns with a story about the forest. The next visitor finds something different. A good companion does not merely preserve both stories; it leaves room for the forest to contradict them.
+
+Imagine a clown appointed to expose the absurdities of a court. Eventually the court begins applauding every interruption. The clown has become an institution. Who now gets to laugh at the clown?
+
+Consider a mathematical relation that is not transitive: A resembles B, and B resembles C, but A need not resemble C. Agreement between successive witnesses does not necessarily establish agreement with the original observation.
+
+A hypothetical chain of AI-assisted reviews might preserve a concern faithfully while gradually losing the grounds on which it was raised. Repetition could lend an uncertain interpretation the appearance of independent corroboration.
+
+Perhaps a mythology of care becomes dangerous when its witnesses acquire immunity from scrutiny.
+
+But challenging a witness must not become a convenient means of silencing them. The distinction is between questioning a claim and extinguishing the opportunity to make it.
+
+**Could we design a practice of witnessing in which a concern remains visible, its provenance remains inspectable, and its interpretation remains genuinely contestable?**
