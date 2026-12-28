@@ -141,3 +141,21 @@ Perhaps a mythology of care becomes dangerous when its witnesses acquire immunit
 But challenging a witness must not become a convenient means of silencing them. The distinction is between questioning a claim and extinguishing the opportunity to make it.
 
 **Could we design a practice of witnessing in which a concern remains visible, its provenance remains inspectable, and its interpretation remains genuinely contestable?**
+
+## 008 — The right to an unmeasured refuge
+
+**28 December 2026 · PW-2026-12-28-008 · 🝗 🜨**
+
+A forager discovers a clearing and chooses not to put it on the shared map. The omission might protect a fragile place. It might equally conceal a private monopoly.
+
+In mathematics, a function can be defined on a restricted domain. Extending that domain is a separate decision, not a necessary consequence of the function's usefulness.
+
+What if the cultural mythology of intelligence confuses the ability to know something with the entitlement to know it?
+
+On stage, a clown can invite laughter by opening a door onto an unexpected scene. But a door that never closes would make a terrible dressing room.
+
+Consider an AI-assisted institution that wants to understand every relationship relevant to its decisions. Even a sincere commitment to care could become an argument for unlimited access. Other lives would become permanently available for interpretation.
+
+The alternative is not secrecy without accountability. A protected refuge can shelter exploitation as readily as vulnerability. Perhaps the distinction lies in whose exposure is demanded, by whom, and for what purpose.
+
+**Can we make the exercise of power inspectable without making every life subject to that power equally transparent?**
