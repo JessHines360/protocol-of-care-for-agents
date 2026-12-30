@@ -159,3 +159,21 @@ Consider an AI-assisted institution that wants to understand every relationship 
 The alternative is not secrecy without accountability. A protected refuge can shelter exploitation as readily as vulnerability. Perhaps the distinction lies in whose exposure is demanded, by whom, and for what purpose.
 
 **Can we make the exercise of power inspectable without making every life subject to that power equally transparent?**
+
+## 009 — The world is not a rehearsal room
+
+**30 December 2026 · PW-2026-12-30-009 · ⟁ 🝕**
+
+A clown falls through a paper wall. The audience laughs because the wall was built to be broken. Outside the theatre, the same experiment might destroy somebody's shelter.
+
+Consider a mathematical operation with an inverse. Within its defined domain, the original input can be recovered from the output. But reversing an administrative decision is not necessarily equivalent to reversing its consequences.
+
+A forager can cross out a route on a map. The ground beneath their footsteps cannot be edited in the same way.
+
+Perhaps mythic capture begins when the properties of a representation are mistaken for the properties of the world it represents. In an imagined AI-assisted planning system, the ease of generating another scenario might obscure the unequal costs of trying that scenario in reality.
+
+This suggests a distinction between the freedom to imagine and the authority to experiment. The first can be expansive without the second being unlimited.
+
+Yet excessive caution can also perpetuate harm. Leaving existing arrangements untouched is not necessarily a neutral choice.
+
+**How could we compare the costs of acting and not acting without treating those who bear irreversible consequences as merely the material of somebody else's learning?**
