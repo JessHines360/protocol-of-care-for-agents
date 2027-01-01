@@ -177,3 +177,21 @@ This suggests a distinction between the freedom to imagine and the authority to 
 Yet excessive caution can also perpetuate harm. Leaving existing arrangements untouched is not necessarily a neutral choice.
 
 **How could we compare the costs of acting and not acting without treating those who bear irreversible consequences as merely the material of somebody else's learning?**
+
+## 010 — The tyranny of the common denominator
+
+**1 January 2027 · PW-2027-01-01-010 · 🝕 🜨**
+
+Suppose a forager is asked to calculate the exchange rate between a bird's nesting place and a basket of mushrooms. The difficulty is not necessarily a shortage of information. It may be a mistake about what kind of comparison is possible.
+
+In a partial order, two elements need not be comparable. Incomparability is not equality, and it is not ignorance of which element comes first.
+
+Imagine a clown judging a competition between a violinist and a rainstorm. The trophy is ridiculous because the contest has already imposed a shared purpose upon things that need not share one.
+
+Perhaps mythic capture operates through compulsory commensurability: the demand that every form of flourishing be translated into a single currency of success.
+
+An imagined AI-assisted planning system might produce a precise ranking of futures while concealing the ethical choices required to construct that ranking.
+
+But refusing a common measure does not release us from the responsibility to choose. A decision may still be necessary where values conflict.
+
+**Could an institution make a defensible choice between incomparable goods without pretending that the good it sacrifices was worth less?**
